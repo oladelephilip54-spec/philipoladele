@@ -1,3 +1,6 @@
+#sparks {
+  display: none !important;
+}
 :root {
   --bg: #050403;
   --bg2: #0c0a07;
