@@ -21,3 +21,10 @@
   html { scroll-behavior: smooth; }
   body { @apply bg-background text-foreground font-sans antialiased; }
 }
+
+@layer utilities {
+  .marquee-track { animation: marquee 40s linear infinite; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
+}
+@keyframes marquee { to { transform: translateX(-50%); } }
